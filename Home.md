@@ -1,3 +1,7 @@
+## Docs
+
+[maelstrom @jepsen-io](https://github.com/jepsen-io/maelstrom)
+
 ## Test
 ```sh
 # instead of ./maelstrom test ...
