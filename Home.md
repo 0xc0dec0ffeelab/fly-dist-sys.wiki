@@ -17,4 +17,6 @@ docker run -p 8080:8080 --rm ghcr.io/0xc0dec0ffeelab/maelstrom:latest serve
 ```
 
 ## Others
-[fly-io-distributed-systems-challenge @nspring00](https://github.com/nspring00/fly-io-distributed-systems-challenge/tree/main?tab=readme-ov-file)
+- [fly-io-distributed-systems-challenge @nspring00](https://github.com/nspring00/fly-io-distributed-systems-challenge/tree/main?tab=readme-ov-file)
+- [gossip-glomers @teivah](https://github.com/teivah/gossip-glomers)
+- [Gossip-Glomers-Jepsen-Challenges @NavinShrinivas](https://github.com/NavinShrinivas/Gossip-Glomers-Jepsen-Challenges)
